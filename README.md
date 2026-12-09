@@ -2,15 +2,13 @@
 
 I'm a UX researcher and product designer. I like taking a design out of Figma and building it into something people can actually click on.
 
-- 🔭 Currently working on Kathakal, a Malayalam learning game, and a study on how people understand their wearable health scores
-- 🌱 Currently learning how to turn my Figma designs into hand-coded websites
-- 💬 Ask me about UX research, wearables, or music recommendations
+- 🌱 Currently learning how to turn Figma designs into coded websites
 
 📫 **Email:** anitad1@umd.edu
 
 ## 🧰 Tools I Use
 
-<img src="https://skillicons.dev/icons?i=figma,html,css,js,react,vite,bootstrap,firebase,python,flask,vscode,vercel" />
+<img src="https://skillicons.dev/icons?i=figma,html,css,js,react,vite,firebase,python,vscode,vercel" />
 
 ## 📂 Projects
 
@@ -24,4 +22,4 @@ I'm a UX researcher and product designer. I like taking a design out of Figma an
 
 ---
 
-*Always happy to chat about UX research, design, or a good playlist.*
+*Always happy to chat about UX research, wearables technology, or the best hiking spots :)*
